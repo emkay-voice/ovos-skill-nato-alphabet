@@ -1,0 +1,21 @@
+{
+  "skill_id": "ovos-skill-nato-alphabet.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-nato-alphabet",
+  "package_name": "ovos-skill-nato-alphabet",
+  "pip_spec": "ovos-skill-nato-alphabet",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "NATO-alfabetet",
+  "description": "Stavar ett ord med NATO/ICAO:s fonetiska alfabet - Alfa, Bravo, Charlie. Helt offline, en ren uppslagstabell.",
+  "examples": [
+    "stava Andreas med nato-alfabetet",
+    "hur stavar man hej fonetiskt"
+  ],
+  "tags": [
+    "spelling",
+    "nato",
+    "phonetic alphabet",
+    "utility"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-nato-alphabet/main/icon.png"
+}
