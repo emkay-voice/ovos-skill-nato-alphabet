@@ -27,6 +27,11 @@ def test_spell_danish_digit_words(skill):
     assert words == ["Fem"]
 
 
+def test_spell_swedish_and_norwegian_digit_words(skill):
+    assert skill._spell("6", "sv-se") == ["Sex"]
+    assert skill._spell("8", "nb-no") == ["Åtte"]
+
+
 def test_spell_skips_non_alphanumeric(skill):
     """Spaces and punctuation are skipped rather than announced or
     erroring out."""
