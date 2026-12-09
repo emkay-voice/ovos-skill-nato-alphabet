@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#DB6140' width='50' height='50' style='vertical-align:bottom'/> NATO Alphabet
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-nato-alphabet/main/icon.png' card_color='#DB6140' width='50' height='50' style='vertical-align:bottom'/> NATO Alphabet
 
 Spells a word using the NATO/ICAO phonetic alphabet - "spell Andreas using the nato alphabet"
 -> "Alfa, November, Delta, Romeo, Echo, Alfa, Sierra". Genuinely
@@ -65,7 +65,7 @@ pip install ovos-skill-nato-alphabet
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md).
+See [DEVELOPMENT.md](https://github.com/emkay-voice/ovos-skill-nato-alphabet/blob/main/DEVELOPMENT.md).
 
 ## Category
 **Utility**
